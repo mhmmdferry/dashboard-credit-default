@@ -1,0 +1,6 @@
+gradio
+ucimlrepo
+scikit-learn
+pandas
+numpy
+matplotlib
